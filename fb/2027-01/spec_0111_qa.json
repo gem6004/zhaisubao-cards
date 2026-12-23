@@ -1,0 +1,34 @@
+{
+  "dwg_no": "ACI-0111",
+  "rev": "2027",
+  "tag": "QUALITY",
+  "headline": [
+    "三級品管，",
+    "誰負責哪一級？"
+  ],
+  "subtitle": "公共工程施工品質管理制度",
+  "lead": "管制、保證、查核，一層比一層往外",
+  "boxes": [
+    {
+      "code": "LEVEL 1",
+      "title": "品質管制",
+      "note": "承攬廠商：\n自己做、自己查"
+    },
+    {
+      "code": "LEVEL 2",
+      "title": "品質保證",
+      "note": "主辦機關、監造單位：\n確認品管落實",
+      "highlight": true
+    },
+    {
+      "code": "LEVEL 3",
+      "title": "施工查核",
+      "note": "工程主管機關：\n查核小組到工地"
+    }
+  ],
+  "big": {
+    "value": "(2)",
+    "label": "二級・主辦機關",
+    "caption": "施工品質保證系統\n由主辦機關負責"
+  }
+}

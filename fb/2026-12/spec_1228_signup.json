@@ -1,0 +1,39 @@
+{
+  "dwg_no": "ACI-1228",
+  "rev": "2026",
+  "tag": "SIGN UP",
+  "headline": [
+    "課程意願登記，",
+    "今天開放！"
+  ],
+  "subtitle": "建築／營造工程管理輔導課程",
+  "lead": "填表登記不用付款，開放報名時優先通知",
+  "boxes": [
+    {
+      "code": "01 COURSE",
+      "title": "想上哪一班",
+      "note": "建築、營造，甲級或乙級"
+    },
+    {
+      "code": "02 FORMAT",
+      "title": "線上或實體",
+      "note": "台北實體班限額 10 名，看登記人數"
+    },
+    {
+      "code": "03 STATUS",
+      "title": "準備到哪裡",
+      "note": "目前進度、預計什麼時候考"
+    },
+    {
+      "code": "04 QUESTION",
+      "title": "想問老師的話",
+      "note": "把疑問寫下來，讓老師知道",
+      "highlight": true
+    }
+  ],
+  "big": {
+    "value": "12/28",
+    "label": "開放登記",
+    "caption": "現在不用付款\n表單連結在貼文內"
+  }
+}

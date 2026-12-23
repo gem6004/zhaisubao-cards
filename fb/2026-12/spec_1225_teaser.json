@@ -1,0 +1,39 @@
+{
+  "dwg_no": "ACI-1225",
+  "rev": "2026",
+  "tag": "COMING SOON",
+  "headline": [
+    "工程管理輔導課程，",
+    "明年 3 月推出！"
+  ],
+  "subtitle": "建築／營造工程管理・甲級＋乙級",
+  "lead": "線上課程，可以照自己的進度上",
+  "boxes": [
+    {
+      "code": "01 ONLINE",
+      "title": "線上影片",
+      "note": "可重複觀看，不怕工地忙"
+    },
+    {
+      "code": "02 LEVEL",
+      "title": "甲、乙級分單元",
+      "note": "教材同一套，上課單元分開"
+    },
+    {
+      "code": "03 MATERIAL",
+      "title": "三份教材",
+      "note": "專用講義、考試用書、教科書"
+    },
+    {
+      "code": "04 SIGN UP",
+      "title": "12/28 開放登記",
+      "note": "先登記、不用付款",
+      "highlight": true
+    }
+  ],
+  "big": {
+    "value": "3 月",
+    "label": "線上課程推出",
+    "caption": "12/28 中午 12:30\n粉專公開登記表單"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "dwg_no": "ACI-0125",
+  "rev": "2027",
+  "tag": "FAQ",
+  "headline": [
+    "課程常見問題，",
+    "一次回答！"
+  ],
+  "subtitle": "116 年工程管理輔導課程",
+  "lead": "線上課程預計 3 月推出，意願登記中",
+  "boxes": [
+    {
+      "code": "Q1 LEVEL",
+      "title": "甲、乙級一樣嗎？",
+      "note": "教材同一套，上課單元分開"
+    },
+    {
+      "code": "Q2 PAYMENT",
+      "title": "現在要付款嗎？",
+      "note": "不用，開放報名後再公告"
+    },
+    {
+      "code": "Q3 INTERIOR",
+      "title": "有室內裝修班嗎？",
+      "note": "還沒確定，可以先登記"
+    },
+    {
+      "code": "Q4 TAIPEI",
+      "title": "實體班會開嗎？",
+      "note": "限額 10 名，看登記人數決定",
+      "highlight": true
+    }
+  ],
+  "big": {
+    "value": "9,900",
+    "label": "線上課程費用",
+    "caption": "新臺幣，含三份教材\n與模擬考批改"
+  }
+}

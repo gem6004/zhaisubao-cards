@@ -1,0 +1,39 @@
+{
+  "dwg_no": "ACI-0122",
+  "rev": "2027",
+  "tag": "SCHEDULE",
+  "headline": [
+    "年前要趕工，",
+    "先壓縮哪一項？"
+  ],
+  "subtitle": "網圖趕工・要徑法",
+  "lead": "全部工項都加班，花最多錢，工期不一定縮短",
+  "boxes": [
+    {
+      "code": "01 CRITICAL PATH",
+      "title": "先找要徑",
+      "note": "只有要徑決定總工期"
+    },
+    {
+      "code": "02 COST SLOPE",
+      "title": "挑最便宜的壓",
+      "note": "單位趕工成本最低的先壓",
+      "highlight": true
+    },
+    {
+      "code": "03 RECALCULATE",
+      "title": "壓完要重算",
+      "note": "非要徑可能變成新的要徑"
+    },
+    {
+      "code": "04 LIMIT",
+      "title": "有壓縮極限",
+      "note": "不是加越多人就越快"
+    }
+  ],
+  "big": {
+    "value": "(2)",
+    "label": "要徑＋成本最低",
+    "caption": "趕工也要顧到\n品質和安全"
+  }
+}
