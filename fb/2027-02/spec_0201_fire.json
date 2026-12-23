@@ -1,0 +1,3 @@
+{"dwg_no":"ACI-0201","rev":"2027","tag":"MATERIAL","headline":["耐燃一級、二級、三級，","到底怎麼分？"],"subtitle":"室內裝修工程管理・建築技術規則","lead":"名字越「不會燒」，等級越高，數字越小",
+"boxes":[{"code":"CLASS 1","title":"不燃材料","note":"混凝土、磚、鋼鐵、\n玻璃、石灰等"},{"code":"CLASS 2","title":"耐火板","note":"木絲水泥板、\n耐燃石膏板等","highlight":true},{"code":"CLASS 3","title":"耐燃材料","note":"耐燃合板、\n石膏板等"}],
+"big":{"value":"(2)","label":"耐火板＝二級","caption":"石膏板是三級\n耐燃石膏板是二級"}}
